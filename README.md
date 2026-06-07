@@ -46,6 +46,20 @@ The project demonstrates a complete Machine Learning and MLOps pipeline includin
 | Random Forest Regressor         | Best Model  |
 
 ---
+## Results
+
+| Model | R² Score |
+|---------|---------|
+| Linear Regression | -19.87 |
+| Ridge Regression | -19.53 |
+| SVR | 0.17 |
+| Random Forest | 0.34 |
+
+Best Model: Random Forest Regressor
+
+Tuned Random Forest Cross-Validation R²:
+- Mean R² = 0.37
+- Best R² = 0.44
 
 ## Hyperparameter Tuning
 
@@ -105,6 +119,23 @@ http://localhost:8000/docs
 ```
 
 ---
+## API Endpoints
+
+GET /
+
+POST /predict
+example:
+{
+  "Green_P2P": 51.17,
+  "Green_ACDC": 0.05,
+  "Red_P2P": 50.14,
+  "Red_ACDC": 0.12,
+  "IR_P2P": 45.11,
+  "IR_ACDC": 0.14
+}
+{
+  "Predicted_Hemoglobin": 14.15
+}
 
 ## Docker Deployment
 
